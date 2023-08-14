@@ -44,9 +44,9 @@
 * Jarik - SaveData
 
 ## Sound Designers & Voice Actors
-* Poppy
-* KuletXCore
-* diggy631
+* [Poppy](https://twitter.com/PoppyBeanVT)
+* [KuletXCore](https://twitter.com/KuletXCore)
+* [diggy631](https://twitter.com/diggy631)
 
 ## Special Thanks
 * MICA Team

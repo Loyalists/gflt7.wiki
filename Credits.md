@@ -1,5 +1,9 @@
 **Following links may contain NSFW contents. Use them at your own risk.**
 ***
+## Developers
+* Loyalists - Producer
+* k7Ysh5A_4.1. - Technical Support, [All-around Enhancement](https://steamcommunity.com/workshop/filedetails/?id=2994481309)
+
 ## 3D Assets
 * fuku - UMP45
 * Aerk - [HK416](https://www.pixiv.net/artworks/91766904)
@@ -38,3 +42,27 @@
 * Cabcon - [GSC Mod Menu](https://github.com/mcabcon/EnCoReV20)
 * WarpSpider - [Team Bots for ZM](https://steamcommunity.com/sharedfiles/filedetails/?id=1884494174)
 * Jarik - SaveData
+
+## Sound Designers & Voice Actors
+* Poppy
+* KuletXCore
+* diggy631
+
+## Special Thanks
+* MICA Team
+* Johnny
+* DYA37
+* Enclave General Yae
+* Amy Tsurimi
+* Shinrei
+* IOP Wiki
+
+## Beta Testers
+* Amy Tsurimi
+* KuletXCore
+* Enclave General Yae
+* Commander Tremor
+* balk
+* Void
+* Rao-Nyan
+* JACKRAY

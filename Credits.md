@@ -25,3 +25,16 @@
 * empty - [M4 SOPMOD II Jr.](https://steamcommunity.com/sharedfiles/filedetails/?id=2153301431)
 * Salvation - [Ouroboros](https://www.pixiv.net/artworks/94696382)
 * BasicallyImEric - [Dreamer](https://www.pixiv.net/artworks/101612557)
+
+## Contributors
+* Scobalula - Greyhound, HydraX, [T7MTEnhancements](https://github.com/Scobalula/T7MTEnhancements)
+* tesc - [TF's Zombie Options](https://steamcommunity.com/sharedfiles/filedetails/?id=2235166237)
+* DualVII - [Zombie Counter](https://wiki.modme.co/wiki/black_ops_3/basics/Zombie-Counter.html)
+* NateSmithZombies - [Custom Powerup: Zombie Money](https://forum.modme.co/wiki/threads/707.html)
+* ZoekMeMaar - [Custom Powerup: Free Pack A Punch](https://forum.modme.co/wiki/threads/846.html)
+* Markgasus - [Roamer](https://steamcommunity.com/sharedfiles/filedetails/?id=2211637974)
+* shiversoftdev - [t7-source](https://github.com/shiversoftdev/t7-source)
+* KingslayerKyle - [t7-lua](https://github.com/KingslayerKyle/t7-lua)
+* Cabcon - [GSC Mod Menu](https://github.com/mcabcon/EnCoReV20)
+* WarpSpider - [Team Bots for ZM](https://steamcommunity.com/sharedfiles/filedetails/?id=1884494174)
+* Jarik - SaveData

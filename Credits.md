@@ -10,7 +10,6 @@
 * uck_eck_uck, eLLine - [AR Team](https://www.pixiv.net/artworks/86652699)
 * RewkaTH - [AK-12](https://www.pixiv.net/artworks/87422958)
 * 阡陌菌 - [P90](https://www.pixiv.net/artworks/80309864)
-* 阡陌菌 - [Nyto](https://www.pixiv.net/artworks/80470484)
 * XzDash - [TAC-50](https://steamcommunity.com/sharedfiles/filedetails/?id=2842026326)
 * NxhardcorE - [RFB](https://www.pixiv.net/artworks/81661321)
 * NxhardcorE - G36C
@@ -29,6 +28,7 @@
 * empty - [M4 SOPMOD II Jr.](https://steamcommunity.com/sharedfiles/filedetails/?id=2153301431)
 * Salvation - [Ouroboros](https://www.pixiv.net/artworks/94696382)
 * BasicallyImEric - [Dreamer](https://www.pixiv.net/artworks/101612557)
+* Loyalists - [Dima](https://www.pixiv.net/artworks/101258624)
 
 ## Contributors
 * Scobalula - Greyhound, HydraX, [T7MTEnhancements](https://github.com/Scobalula/T7MTEnhancements)
@@ -49,9 +49,12 @@
 * [KuletXCore](https://twitter.com/KuletXCore)
 * [diggy631](https://twitter.com/diggy631)
 
+## 2D Artists
+* Johnny
+* newbie.Tin
+
 ## Special Thanks
 * MICA Team
-* Johnny
 * DYA37
 * Enclave General Yae
 * Amy Tsurimi

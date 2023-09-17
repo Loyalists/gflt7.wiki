@@ -59,6 +59,7 @@
 * Enclave General Yae
 * Amy Tsurimi
 * Shinrei
+* Nitro
 * IOP Wiki
 
 ## Beta Testers

@@ -43,6 +43,7 @@
 * WarpSpider - [Team Bots for ZM](https://steamcommunity.com/sharedfiles/filedetails/?id=1884494174)
 * Jarik - SaveData
 * Ronan - [Classic Perk Shaders](https://www.devraw.net/releases/classic-perk-shaders)
+* Sphynx - AAE Bot-related console commands
 
 ## Sound Designers & Voice Actors
 * [Poppy](https://twitter.com/PoppyBeanVT)

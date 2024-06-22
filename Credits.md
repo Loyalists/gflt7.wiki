@@ -44,6 +44,7 @@
 * Jarik - SaveData
 * Ronan - [Classic Perk Shaders](https://www.devraw.net/releases/classic-perk-shaders)
 * Sphynx - AAE bot-related console commands
+* Kinglasyer Kyle - HUD Scripts
 
 ## Sound Designers & Voice Actors
 * [Poppy](https://twitter.com/PoppyBeanVT)

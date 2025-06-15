@@ -45,6 +45,7 @@
 * Ronan - [Classic Perk Shaders](https://www.devraw.net/releases/classic-perk-shaders)
 * Sphynx - AAE bot-related console commands
 * Kinglasyer Kyle - HUD Scripts
+* MystifiedTulip - [Checkpoints](https://steamcommunity.com/sharedfiles/filedetails/?id=3485695960)
 
 ## Sound Designers & Voice Actors
 * [Poppy](https://twitter.com/PoppyBeanVT)
